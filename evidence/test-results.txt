@@ -1,0 +1,18 @@
+﻿UTC 2026-12-11 17:17:14Z | Microsoft Windows NT 6.2.9200.0 | 32-bit process | 22 logical CPUs
+PASS After accepts input during processing
+PASS Cancel discards partial output
+PASS Injected fault handled, mode 0
+PASS Injected fault handled, mode 1
+PASS Completed full batch, pair 1 mode 0
+PASS Completed full batch, pair 1 mode 1
+PASS UI timer serviced only in After with a smaller maximum gap, pair 1
+PASS All account IDs and balances match by position, pair 1
+PASS Completed full batch, pair 2 mode 1
+PASS Completed full batch, pair 2 mode 0
+PASS UI timer serviced only in After with a smaller maximum gap, pair 2
+PASS All account IDs and balances match by position, pair 2
+PASS Completed full batch, pair 3 mode 0
+PASS Completed full batch, pair 3 mode 1
+PASS UI timer serviced only in After with a smaller maximum gap, pair 3
+PASS All account IDs and balances match by position, pair 3
+PASS Different row counts cannot pass comparison

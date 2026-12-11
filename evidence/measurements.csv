@@ -1,0 +1,7 @@
+pair,mode,rows,elapsed_ms,max_ui_gap_ms,ui_ticks
+1,Before,200000,644,644,0
+1,After,200000,679,71,10
+2,After,200000,662,77,10
+2,Before,200000,636,636,0
+3,Before,200000,649,649,0
+3,After,200000,778,68,12

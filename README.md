@@ -1,4 +1,4 @@
-# LedgerBench �� UP-002
+# LedgerBench · UP-002
 A C# WinForms demo for investigating a desktop application that becomes unresponsive during a batch calculation. Both buttons run the same synthetic 36-month account forecast. Each row has a stable account index, an opening balance and a rate. Each monthly interest posting is rounded to cents.
 
 ## Run on Windows
@@ -30,4 +30,3 @@ Elapsed time covers the calculation, including worker scheduling and return to t
 
 ## Acceptance and measured outcome
 Development, user testing on Windows and business-owner review are complete for v1.0.0. Across three paired trials, the median maximum UI gap fell from 644 ms to 71 ms. Median elapsed batch time increased from 644 ms to 679 ms. The observed gain was UI responsiveness. All account balances matched.
-
